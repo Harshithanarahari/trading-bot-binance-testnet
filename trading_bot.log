@@ -1,0 +1,7 @@
+2026-03-14 11:33:15,956 - INFO - {}
+2026-03-14 11:42:49,223 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-14 11:48:00,969 - INFO - {}
+2026-03-14 12:03:22,706 - INFO - {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'status': 'FILLED'}
+2026-03-14 12:03:22,707 - INFO - {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'status': 'FILLED'}
+2026-03-14 12:08:43,957 - INFO - {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'status': 'FILLED'}
+2026-03-14 12:08:43,958 - INFO - {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'status': 'FILLED'}
